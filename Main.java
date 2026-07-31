@@ -30,17 +30,22 @@ public class Main
 
   public static void main(String[] args)
   {
-    /***** DECLARATION SECTION *****/
+    Country germany = new Country("Germany", 256000, 84000000, 16.6, 28.0, 4800000);
 
-    /***** INITIALIZATION SECTION *****/
+    Country canada = new Country("Canada", 520000, 41400000, 10.6, 28.0, 1482400);
 
-    /***** INTRO SECTION *****/
+    Country japan = new Country("Japan", 211846, 122400000, 15.4, 30.0, 2500000);
 
-    /***** INPUT SECTION *****/
 
-    /***** PROCESSING SECTION *****/
+    System.out.println(germany.getName());
+    System.out.println(germany.calculateUnemploymentRate());
 
-    /***** OUTPUT SECTION *****/
+    System.out.println(canada.getName());
+    System.out.println(canada.calculateUnemploymentRate());
+
+    System.out.println(japan.getName());
+    System.out.println(japan.calculateUnemploymentRate());
+
     
   }
   /***** STATIC METHODS *****/
